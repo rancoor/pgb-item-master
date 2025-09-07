@@ -1,0 +1,24 @@
+{
+  "name": "item-master",
+  "version": "1.0.0",
+  "description": "Item Creation Tool",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rancoor/pgb-item-master.git"
+  },
+  "keywords": [
+    "tool",
+    "item",
+    "master"
+  ],
+  "author": "Amos Cheruiyot",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/rancoor/pgb-item-master/issues"
+  },
+  "homepage": "https://github.com/rancoor/pgb-item-master#readme"
+}
